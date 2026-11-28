@@ -60,6 +60,7 @@ const DATA = [
     items: [
       { name: "快艇骰子", href: "dice.html" },
       { name: "叠箱子塔", href: "hakotsumi.html" },
+      { name: "弹个球", href: "bounce_ball.html" },
     ],
   },
   {
