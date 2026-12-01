@@ -25,7 +25,6 @@ const DATA = [
       { name: "可视化神经网络手册", href: "neuro_forge.html" },
       { name: "3D 模型节点编辑器",  href: "node_forge.html" },
       { name: "图像节点编辑器",     href: "pixel_flow.html" },
-      { name: "快艇骰子",           href: "dice.html" },
       { name: "图片集",             href: "photo_gallery/index.html" },
       { name: "Pixel Music Canvas", href: "pixel_music_canvas.html" },
       { name: "JSON 数据分析",      href: "json_insight.html" },
@@ -56,10 +55,20 @@ const DATA = [
     ],
   },
   {
-    group: "其他收集（收集别处作品，有问题可反馈）",
+    group: "游戏",
+    group_path: "game/",
     items: [
-      { name: "几猫国产3A大作", href: "collect/几猫国产3A大作.html" },
-      { name: "The Last Boring Slide", href: "collect/The_Last_Boring_Slide.html" },
+      { name: "快艇骰子", href: "dice.html" },
+      { name: "叠箱子塔", href: "hakotsumi.html" },
+      { name: "弹个球", href: "bounce_ball.html" },
+    ],
+  },
+  {
+    group: "其他收集（收集别处作品，有问题可反馈）",
+    group_path: "collect/",
+    items: [
+      { name: "几猫国产3A大作", href: "几猫国产3A大作.html" },
+      { name: "The Last Boring Slide", href: "The_Last_Boring_Slide.html" },
     ],
   },
 ];
